@@ -1,3 +1,5 @@
+nombres = []
+niveles = []
 while True:
     try:
         cantidad_de_ingenieros = int(input("Ingrese una cantidad de ingenieros:\n>"))
@@ -25,8 +27,14 @@ for i in range(cantidad_de_ingenieros):
                 print ("ERROR! Ingrese un nivel entero positivo válido.")
         except:
             print ("ERROR! Ingrese un nivel entero positivo válido.")
+    #Bloque de guardado de datos
+    nombres.append(nombre)
+    niveles.append(nivel_tecnico)
+    #Finaliza el bloque de guardados
     if nivel_tecnico > 45:
         contador_senior += 1
     else:
         contador_junior += 1
 print(f"¡El instituto cuenta con {contador_senior} ingenieros senior y {contador_junior} ingenieros junior!")
+for x in range(cantidad_de_ingenieros):
+    print (f"Ingeniero N°{x+1}: {nombres[x]} - Nivel: {niveles[x]}")
