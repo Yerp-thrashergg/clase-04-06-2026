@@ -27,3 +27,13 @@ print(mascotas)
 #Para modificar el valor de una lista se realiza lo siguiente:
 mascotas[1] = "Doug"
 print (mascotas)
+#Buscar un valor de una lista:
+for i in range (len(mascotas)):
+    if "Doug" == mascotas[i]:
+        print(f"Doug existe en la posicion {i+1}")
+        mascotas.pop(i)
+#Create
+#Read
+#Update
+#Delete
+#CRUD
